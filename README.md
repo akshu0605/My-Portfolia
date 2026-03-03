@@ -1,6 +1,6 @@
 # Akshit Jaswal - Portfolio
 
-A performance-optimized 3D Personal Portfolio Website built using React, Vite, Tailwind CSS, and Framer Motion.
+A performance-optimized World portfolio website built using React, Vite, Tailwind CSS, and Framer Motion.
 
 ## Features
 - Fully responsive modern UI
