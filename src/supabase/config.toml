@@ -1,0 +1,13 @@
+# Supabase Project Configuration
+# This portfolio uses EmailJS for contact forms
+# Edge Functions are minimal stubs for deployment compatibility
+
+[api]
+enabled = true
+port = 54321
+
+[functions.make-server]
+verify_jwt = false
+
+[functions.server]  
+verify_jwt = false
