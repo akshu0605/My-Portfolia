@@ -1,16 +1,18 @@
 import { motion } from 'motion/react';
 import { useInView } from 'motion/react';
 import { useRef, useState } from 'react';
-import { Mail, Github, Linkedin, Twitter, Send, MapPin, Phone } from 'lucide-react';
+import { Mail, Github, Linkedin, Twitter, Send, MapPin, Phone, Download } from 'lucide-react';
 import { Button } from './ui/button';
 import { Input } from './ui/input';
 import { Textarea } from './ui/textarea';
 import { toast } from 'sonner';
 import { formatPhoneNumber } from '../utils/helpers';
+import { ResumeModal, downloadOrPreviewResume } from './ResumeModal';
 
 export function Contact() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.2 });
+  const [isResumeOpen, setIsResumeOpen] = useState(false);
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -36,7 +38,7 @@ export function Contact() {
         from_name: formData.name,
         from_email: formData.email,
         message: formData.message,
-        to_email: 'replyakshit@gmail.com',
+        to_email: 'akshitjaswalrajput@gmail.com',
         reply_to: formData.email,
       };
 
@@ -68,7 +70,7 @@ export function Contact() {
       const body = encodeURIComponent(
         `Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`
       );
-      window.location.href = `mailto:replyakshit@gmail.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:akshitjaswalrajput@gmail.com?subject=${subject}&body=${body}`;
 
       toast.info('Opening your email client...');
     } finally {
@@ -98,7 +100,7 @@ export function Contact() {
     {
       icon: Mail,
       label: 'Email',
-      href: 'mailto:replyakshit@gmail.com',
+      href: 'mailto:akshitjaswalrajput@gmail.com',
       color: 'hover:text-primary',
     },
   ];
@@ -107,7 +109,7 @@ export function Contact() {
     {
       icon: Mail,
       label: 'Email',
-      value: 'replyakshit@gmail.com',
+      value: 'akshitjaswalrajput@gmail.com',
     },
     {
       icon: Phone,
@@ -117,7 +119,7 @@ export function Contact() {
     {
       icon: MapPin,
       label: 'Location',
-      value: 'VIT-AP University, India',
+      value: 'Himachal Pradesh / VIT-AP University, India',
     },
   ];
 
@@ -299,15 +301,25 @@ export function Contact() {
             >
               <div className="flex items-center justify-center gap-2 mb-2">
                 <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse" />
-                <p className="text-lg">Available for Projects</p>
+                <p className="text-lg">Open to Software Engineer Roles</p>
               </div>
-              <p className="text-foreground/70 text-sm">
-                Open to freelance opportunities and collaborations
+              <p className="text-foreground/70 text-sm mb-4">
+                Seeking fresher Software Engineer opportunities (Full-Stack, AI/ML &amp; .NET) and impactful collaborations
               </p>
+              <Button
+                onClick={() => downloadOrPreviewResume(() => setIsResumeOpen(true))}
+                variant="outline"
+                className="border-primary text-primary hover:bg-primary hover:text-white"
+              >
+                <Download className="mr-2 h-4 w-4" />
+                Download / View Resume
+              </Button>
             </motion.div>
           </motion.div>
         </div>
       </div>
+
+      <ResumeModal open={isResumeOpen} onOpenChange={setIsResumeOpen} />
     </section>
   );
 }

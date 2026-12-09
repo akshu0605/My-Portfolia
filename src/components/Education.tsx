@@ -11,29 +11,29 @@ export function Education() {
     {
       year: '',
       title: 'First Year',
-      description: 'Started my college journey at VIT-AP University - filled with new experiences, learning, and memories',
+      description: 'Started my B.Tech CSE (AI & Machine Learning) journey at VIT-AP University — building strong foundations in C, C++, Java, and engineering fundamentals.',
       achievement: 'Foundation in Programming',
       icon: GraduationCap,
     },
     {
       year: '',
       title: 'Second Year',
-      description: 'Deepened understanding of data structures, algorithms, and software development',
-      achievement: 'Academic Excellence',
+      description: 'Deepened core Computer Science mastery across Object-Oriented Programming, DSA, DAA, DBMS, Operating Systems, Computer Networks, and Software Engineering.',
+      achievement: 'Core CS Mastery',
       icon: BookOpen,
     },
     {
       year: '',
-      title: 'Third Year - Current',
-      description: 'Specializing in AI/ML, advanced web development, and full-stack technologies',
-      achievement: 'Advanced Specialization',
+      title: 'Third Year',
+      description: 'Built full-stack web apps and AI/ML solutions, completed a six-month paid UI/UX Design Internship at Design House, led tech initiatives as CodeChef Campus Chapter Tech Team Head, and competed at BITS Pilani & Smart India Hackathon.',
+      achievement: 'Applied Engineering & Leadership',
       icon: Code,
     },
     {
       year: '',
-      title: 'Looking Ahead',
-      description: 'Preparing for final year with focus on capstone projects and industry readiness',
-      achievement: 'Future Goals',
+      title: 'Fourth Year (Current — Semester 1)',
+      description: 'Final-year B.Tech CSE (AI/ML) scholar delivering the FinMax Capstone platform and learning C#, ASP.NET Core, and Microsoft SQL Server for Software Engineer roles.',
+      achievement: 'Final Year & .NET Readiness',
       icon: Award,
     },
   ];
@@ -51,10 +51,10 @@ export function Education() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl sm:text-5xl lg:text-6xl mb-6 bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
-            Education Journey
+            Education
           </h2>
           <p className="text-xl text-foreground/70 max-w-3xl mx-auto">
-            From freshman to third-year scholar - a journey of continuous learning and growth at VIT-AP
+            B.Tech, Computer Science and Engineering (AI and Machine Learning) at VIT-AP University — Currently in Fourth Year, First Semester
           </p>
         </motion.div>
 
@@ -135,17 +135,17 @@ export function Education() {
           {[
             {
               title: 'VIT-AP University',
-              description: 'Computer Science Engineering',
+              description: 'B.Tech, Computer Science & Engineering (AI & Machine Learning)',
               icon: '🎓',
             },
             {
-              title: 'Third Year Student',
-              description: 'Expected Graduation 2027',
+              title: 'Fourth Year, First Semester',
+              description: 'Final-Year Scholar • Expected Graduation 2027',
               icon: '📚',
             },
             {
-              title: 'Tech Enthusiast',
-              description: 'AI, Web Dev & UI/UX',
+              title: 'Software Engineer (Fresher)',
+              description: 'Web Apps, REST APIs, AI/ML & .NET Development',
               icon: '💻',
             },
           ].map((item, index) => (

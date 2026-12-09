@@ -20,7 +20,7 @@ export function Footer() {
     { icon: Github, href: 'https://github.com/akshu0605', label: 'GitHub' },
     { icon: Linkedin, href: 'https://in.linkedin.com/in/akshit-jaswal-7554172b7', label: 'LinkedIn' },
     { icon: Twitter, href: 'https://x.com/im__akshit?s=11', label: 'X' },
-    { icon: Mail, href: 'mailto:replyakshit@gmail.com', label: 'Email' },
+    { icon: Mail, href: 'mailto:akshitjaswalrajput@gmail.com', label: 'Email' },
   ];
 
   return (

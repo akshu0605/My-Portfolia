@@ -1,11 +1,13 @@
 import { motion, useScroll, useTransform } from 'motion/react';
-import { Download, Mail, ArrowRight, Github, Linkedin, Twitter } from 'lucide-react';
-import { useRef } from 'react';
+import { Download, Mail, Github, Linkedin, Twitter } from 'lucide-react';
+import { useRef, useState } from 'react';
 import { Button } from './ui/button';
 import profileImage from '../assets/0920d296bf2a1fe00f005f2406dcd03f96159519.png';
+import { ResumeModal, downloadOrPreviewResume } from './ResumeModal';
 
 export function Hero() {
   const containerRef = useRef<HTMLElement>(null);
+  const [isResumeOpen, setIsResumeOpen] = useState(false);
   const { scrollYProgress } = useScroll({
     target: containerRef,
     offset: ["start start", "end start"],
@@ -16,7 +18,7 @@ export function Hero() {
   const y2 = useTransform(scrollYProgress, [0, 1], [0, -200]);
   const opacity = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
 
-  const scrollToSection = (href) => {
+  const scrollToSection = (href: string) => {
     const element = document.querySelector(href);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
@@ -82,13 +84,13 @@ export function Hero() {
               className="space-y-2"
             >
               <p className="text-xl sm:text-2xl text-foreground/90">
-                Software Engineering Student
+                Software Engineer (Fresher)
               </p>
               <p className="text-xl sm:text-2xl text-foreground/90">
-                Front-End & AI Developer
+                Final-Year B.Tech CSE (AI/ML) Student
               </p>
               <p className="text-xl sm:text-2xl text-foreground/90">
-                UI/UX Enthusiast
+                Full-Stack, AI/ML &amp; .NET Developer
               </p>
             </motion.div>
 
@@ -98,7 +100,7 @@ export function Hero() {
               transition={{ delay: 0.6 }}
               className="text-foreground/70 text-lg max-w-xl"
             >
-              Passionate about creating innovative solutions and pushing boundaries both in technology and sports.
+              Final-year B.Tech Computer Science and Engineering (AI/ML) student at VIT-AP University seeking a fresher Software Engineer role. Grounded in OOP, DSA, and DBMS, with project experience in web apps, REST APIs, databases, and currently learning C#, ASP.NET Core, and SQL Server.
             </motion.p>
 
             <motion.div
@@ -108,7 +110,7 @@ export function Hero() {
               className="flex flex-wrap gap-4 pt-4"
             >
               <Button
-                onClick={() => window.open('#', '_blank')}
+                onClick={() => downloadOrPreviewResume(() => setIsResumeOpen(true))}
                 className="bg-primary hover:bg-primary/90 text-white px-6 py-6 rounded-xl shadow-lg shadow-primary/30 group"
               >
                 <Download className="mr-2 h-5 w-5 group-hover:animate-bounce" />
@@ -186,7 +188,7 @@ export function Hero() {
                 }}
                 className="absolute -top-4 -right-4 glass rounded-2xl p-4 shadow-lg"
               >
-                <p className="text-sm">💻 AI & Web Dev</p>
+                <p className="text-sm">💻 Web, AI &amp; .NET</p>
               </motion.div>
 
               <motion.div
@@ -235,6 +237,8 @@ export function Hero() {
           />
         </div>
       </motion.div>
+
+      <ResumeModal open={isResumeOpen} onOpenChange={setIsResumeOpen} />
     </section>
   );
 }

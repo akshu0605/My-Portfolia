@@ -8,6 +8,7 @@ import { Footer } from './components/Footer';
 // Lazy loading components for better Vercel performance & smaller initial bundle
 const About = lazy(() => import('./components/About').then((module) => ({ default: module.About })));
 const Skills = lazy(() => import('./components/Skills').then((module) => ({ default: module.Skills })));
+const Experience = lazy(() => import('./components/Experience').then((module) => ({ default: module.Experience })));
 const Projects = lazy(() => import('./components/Projects').then((module) => ({ default: module.Projects })));
 const Certifications = lazy(() => import('./components/Certifications').then((module) => ({ default: module.Certifications })));
 const Education = lazy(() => import('./components/Education').then((module) => ({ default: module.Education })));
@@ -74,6 +75,7 @@ export default function App() {
         <Suspense fallback={<LoadingFallback />}>
           <About />
           <Skills />
+          <Experience />
           <Projects />
           <Certifications />
           <Education />

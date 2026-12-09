@@ -1,7 +1,7 @@
 import { motion } from 'motion/react';
 import { useInView } from 'motion/react';
 import { useRef } from 'react';
-import { GraduationCap, School, Trophy, Heart } from 'lucide-react';
+import { GraduationCap, School, Trophy, Code2 } from 'lucide-react';
 
 export function About() {
   const ref = useRef(null);
@@ -11,25 +11,25 @@ export function About() {
     {
       icon: GraduationCap,
       title: 'Current Education',
-      description: 'Third-year Software Engineering student at VIT-AP University',
+      description: 'Final-year B.Tech Computer Science and Engineering (AI/ML) student at VIT-AP University (Fourth Year, First Semester).',
       color: 'from-primary to-primary/50',
     },
     {
       icon: School,
-      title: 'Academic Foundation',
-      description: 'Strong academic background from HIM Academy Public School',
+      title: 'Academic & CS Foundation',
+      description: 'Academic foundation from HIM Academy Public School, grounded in OOP, DSA, DAA, DBMS, Operating Systems, and Computer Networks.',
       color: 'from-secondary to-secondary/50',
     },
     {
       icon: Trophy,
-      title: 'Sports Excellence',
-      description: 'National-level badminton player with competitive tournament experience',
+      title: 'Sports & Leadership',
+      description: 'National-level badminton player and Tech Team Head at CodeChef Campus Chapter, driving coding events and teamwork.',
       color: 'from-primary to-secondary',
     },
     {
-      icon: Heart,
-      title: 'Collaborative Spirit',
-      description: 'Passionate about teamwork and building innovative solutions together',
+      icon: Code2,
+      title: 'Career Interests',
+      description: 'Seeking a fresher Software Engineer role; building web apps, REST APIs, and AI/ML projects while learning C#, ASP.NET Core, and SQL Server.',
       color: 'from-secondary to-primary',
     },
   ];
@@ -50,7 +50,7 @@ export function About() {
             About Me
           </h2>
           <p className="text-xl text-foreground/70 max-w-3xl mx-auto">
-            A passionate developer and athlete, combining technical expertise with sports discipline to create exceptional results
+            Final-year B.Tech CSE (AI/ML) student at VIT-AP University combining CS fundamentals, full-stack &amp; AI/ML project experience, and athletic discipline
           </p>
         </motion.div>
 
@@ -98,16 +98,16 @@ export function About() {
           <div className="bg-gradient-to-br from-card to-card/50 backdrop-blur-sm rounded-3xl p-8 lg:p-12 border border-border relative overflow-hidden">
             <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-secondary/5" />
             <div className="relative z-10">
-              <h3 className="text-3xl mb-6 text-center">My Journey</h3>
+              <h3 className="text-3xl mb-6 text-center">Professional Summary &amp; Journey</h3>
               <div className="space-y-6 text-foreground/80 max-w-4xl mx-auto">
                 <p className="leading-relaxed">
-                  As a third-year Software Engineering student at VIT-AP University, I've cultivated a strong foundation in technology and innovation. My journey began at HIM Academy Public School, where I developed not just academic excellence, but also a competitive spirit through national-level badminton.
+                  I am a final-year B.Tech Computer Science and Engineering (AI and Machine Learning) student at VIT-AP University, currently in my Fourth Year, First Semester, seeking a fresher Software Engineer role. My journey began at HIM Academy Public School, where I built both academic discipline and a competitive mindset as a national-level badminton player.
                 </p>
                 <p className="leading-relaxed">
-                  My technical expertise spans across AI development, UI/UX design, React.js, and Java. I'm particularly passionate about front-end development and artificial intelligence, constantly exploring new ways to create intuitive and intelligent user experiences.
+                  Grounded in OOP, DSA, DAA, DBMS, Operating Systems, Computer Networks, and Software Engineering, I have hands-on project experience building full-stack web applications, REST APIs, and relational and NoSQL databases (PostgreSQL, MongoDB, Supabase), alongside AI/ML systems using CNNs, NLP, and Generative AI, and real-world UI/UX design from my six-month paid internship at Design House.
                 </p>
                 <p className="leading-relaxed">
-                  The discipline and teamwork I've learned from competitive sports have shaped my approach to software development. I believe in collaborative innovation, where diverse perspectives come together to build something truly exceptional.
+                  Currently, I am learning C#, .NET Core, ASP.NET Core (MVC, Web API, Blazor), and Microsoft SQL Server (T-SQL, Stored Procedures, CTEs, Indexing, Query Optimization) along with SOLID principles, Design Patterns, Microservices, Docker, Kubernetes, and CI/CD to build a career in .NET development.
                 </p>
               </div>
             </div>
